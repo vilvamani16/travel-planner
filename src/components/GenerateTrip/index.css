@@ -1,0 +1,9 @@
+.generate-trip-container{
+    background-image: url("/bg-img.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    flex: 1;
+    border-left: 1px solid #ffffff2f;
+}

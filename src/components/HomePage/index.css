@@ -1,0 +1,151 @@
+.homepage-container{
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+}
+
+
+.sidebar-container{
+    background-image: url("sidebar-img.png");
+    min-height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    max-width: 260px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-card{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bars{
+    display: none;
+}
+
+.website-title{
+    color: rgba(0, 0, 0, 0.925);
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.website-description{
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.sidebar-content-card{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    flex: 1;
+}
+
+.chatbox-card{
+    padding: 16px;
+    background-image: url("/chatbot-img.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 20vh;
+    border-radius: 15px;
+    color: white;
+    
+}
+
+.sidebar-card{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar-content{
+    width: 100%;
+}
+
+.link-item{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.link-item svg{
+    font-size: 20px;
+}
+
+.link-item:hover{
+    transform: translateX(5px);
+    background-color: rgb(2, 2, 2);
+    color: white;
+}
+
+.sidebar-content button{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 12px;
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar-content button:hover{
+    transform: translate(-3px);
+    color: red;
+}
+
+.sidebar-content button svg{
+    font-size: 20px;
+}
+
+
+@media screen and (max-width: 678px) {
+    .sidebar-content-card {
+        display: none;
+    }
+
+    .bars {
+        display: block;
+    }
+
+    .homepage-container{
+        flex-direction: column;
+    }
+
+    .sidebar-container{
+        background-image: url("sidebar-img.png");
+        min-height: 30vh;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 100%;
+        max-width: 500px;
+        padding: 24px 20px;
+        display: flex;
+        flex-direction: column;
+    }
+}
