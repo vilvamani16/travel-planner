@@ -41,7 +41,17 @@ const Dashboard = () => {
         const getTripsList = async() => {
             try{
                 const API_URL = import.meta.env.VITE_BACKEND_URL;
-                const response = await axios.get(`${API_URL}/trips/`)
+                const token = localStorage.getItem("token")
+                const response = await axios.get(
+                    `${API_URL}/trips/`,
+                    {
+                        headers: {
+                            Authorization: `Bearer ${token}`
+                        }
+                    }
+                )
+                console.log(token)
+                console.log(response)
                 const data = response.data
                 console.log(data)
                 setTripsList(data)
@@ -52,6 +62,10 @@ const Dashboard = () => {
 
         getTripsList()
     }, [])
+
+    const user = JSON.parse(localStorage.getItem("user"));
+
+    console.log(user)
 
     const cardsPerPage = 3;
 
@@ -74,7 +88,7 @@ const Dashboard = () => {
         <div className="dashboard-conatiner">
             <div className="header-dashboard">
                 <div className="header-text">
-                    <h1 className="header-title">Welcome Vilvamani</h1>
+                    <h1 className="header-title">Welcome, {user?.name}</h1>
                     <p className="header-description">Let's plan your next adventure</p>
                 </div>
                 <div className="search-card">

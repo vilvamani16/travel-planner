@@ -1,4 +1,4 @@
-import {Link, Outlet} from "react-router-dom"
+import {Link, Outlet, useNavigate} from "react-router-dom"
 
 import {
 FaHome,
@@ -13,6 +13,12 @@ FaHome,
 import "./index.css"
 
 const HomePage = () => {
+    const navigate = useNavigate()
+    const onClickLogout = () => {
+        localStorage.removeItem("token")
+        localStorage.removeItem("user")
+        navigate("/login")
+    }
     return(
         <div className="homepage-container">
             <div className="sidebar-container">
@@ -56,7 +62,7 @@ const HomePage = () => {
                             </Link>
                         </div>
                         <div className="sidebar-content">
-                            <button type="submit">
+                            <button type="submit" onClick={onClickLogout}>
                                 <FaSignOutAlt/>
                                 Logout
                             </button>

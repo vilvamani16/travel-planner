@@ -1,0 +1,472 @@
+.register-container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 80px;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("/registerpage.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.register-card{
+    width:45%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.register-title{
+    font-size:70px;
+    color:#fff;
+    font-weight:700;
+    line-height:1.2;
+    text-shadow:0 8px 30px rgba(0,0,0,.5);
+}
+
+.register-form{
+    width:40%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.register-card-container{
+    width:100%;
+    max-width:460px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+.register-text{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.register-form-title{
+    color:#fff;
+    font-size:36px;
+    margin-bottom:8px;
+}
+
+.register-form-description{
+    color:#d1d5db;
+    font-size:15px;
+}
+
+.register-input{
+    width:100%;
+    height:58px;
+
+    margin-bottom:18px;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 18px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.3s;
+}
+
+.register-input:hover,
+.register-input:focus-within{
+
+    border-color:#3b82f6;
+
+    box-shadow:0 0 18px rgba(59,130,246,.35);
+
+}
+
+.register-input-box{
+
+    width:100%;
+    height:100%;
+
+    border:none;
+    outline:none;
+
+    background:transparent;
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+.register-input-box::placeholder{
+
+    color:#d1d5db;
+
+}
+
+.terms-card{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+    margin:20px 0;
+
+}
+
+.register-btn{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    background:linear-gradient(90deg,#2563eb,#3b82f6);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.register-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.45);
+
+}
+
+.or-card{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:22px 0;
+
+}
+
+.or-text{
+
+    color:#d1d5db;
+
+}
+
+.google-login-button{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+}
+
+.google-logo{
+
+    width:24px;
+
+}
+
+.signin-card{
+
+    margin-top:25px;
+
+    text-align:center;
+
+}
+
+.signin-text{
+
+    color:white;
+
+}
+
+.linkitem{
+
+    color:#60a5fa;
+
+    text-decoration:none;
+
+}
+
+.linkitem:hover{
+
+    text-decoration:underline;
+
+}
+
+@media screen and (max-width:1200px){
+
+    .register-container{
+        padding:0 40px;
+    }
+
+    .register-card{
+        width:45%;
+    }
+
+    .register-form{
+        width:50%;
+    }
+
+    .register-title{
+        font-size:55px;
+    }
+
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media screen and (max-width:992px){
+
+    .register-container{
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        align-items:center;
+
+        padding:40px 20px;
+
+    }
+
+    .register-card{
+
+        width:100%;
+
+        margin-bottom:30px;
+
+    }
+
+    .register-title{
+
+        font-size:42px;
+
+        text-align:center;
+
+    }
+
+    .register-form{
+
+        width:100%;
+
+    }
+
+    .register-card-container{
+
+        max-width:500px;
+
+        width:100%;
+
+        padding:35px;
+
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media screen and (max-width:768px){
+
+    .register-container{
+
+        padding:20px;
+
+        background-position:center;
+
+    }
+
+    .register-card{
+
+        display:none;
+
+    }
+
+    .register-form{
+
+        width:100%;
+
+        min-height:100vh;
+
+        justify-content:center;
+
+        align-items:center;
+
+    }
+
+    .register-card-container{
+
+        width:100%;
+
+        padding:28px;
+
+        border-radius:20px;
+
+    }
+
+    .register-form-title{
+
+        font-size:30px;
+
+    }
+
+    .register-form-description{
+
+        font-size:14px;
+
+    }
+
+    .register-input{
+
+        height:52px;
+
+    }
+
+    .register-input-box{
+
+        font-size:15px;
+
+    }
+
+    .register-btn{
+
+        height:52px;
+
+        font-size:16px;
+
+    }
+
+    .google-login-button{
+
+        height:52px;
+
+        font-size:15px;
+
+    }
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media screen and (max-width:480px){
+
+    .register-container{
+
+        padding:15px;
+
+    }
+
+    .register-card-container{
+
+        padding:22px;
+
+    }
+
+    .register-form-title{
+
+        font-size:26px;
+
+    }
+
+    .register-form-description{
+
+        font-size:13px;
+
+    }
+
+    .register-input{
+
+        height:48px;
+
+        padding:0 14px;
+
+    }
+
+    .register-input-box{
+
+        font-size:14px;
+
+    }
+
+    .register-btn{
+
+        height:48px;
+
+        font-size:15px;
+
+    }
+
+    .google-login-button{
+
+        height:48px;
+
+        font-size:14px;
+
+    }
+
+    .terms-card{
+
+        font-size:13px;
+
+    }
+
+    .signin-text{
+
+        font-size:14px;
+
+    }
+
+}
