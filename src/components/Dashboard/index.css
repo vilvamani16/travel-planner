@@ -302,3 +302,202 @@
     border-radius: 3px;
     margin-top: 8px;
 }
+
+/* ===========================
+   Large Tablet (1024px)
+=========================== */
+
+@media screen and (max-width:1024px){
+
+    .header-dashboard{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .search-card{
+        width:100%;
+        max-width:450px;
+    }
+
+    .trip-item{
+        flex:0 0 calc((100% - 24px)/2);
+    }
+
+    .popular-destniation-card{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+
+/* ===========================
+   Tablet (768px)
+=========================== */
+
+@media screen and (max-width:768px){
+
+    .dashboard-conatiner{
+        min-height:auto;
+    }
+
+    .header-dashboard{
+        padding:20px 16px;
+        gap:16px;
+    }
+
+    .header-title{
+        font-size:28px;
+    }
+
+    .header-description{
+        font-size:15px;
+    }
+
+    .search-card{
+        width:100%;
+    }
+
+    .your-trip-container{
+        padding:20px 16px;
+    }
+
+    .your-trip-title{
+        font-size:26px;
+    }
+
+    .trip-item{
+        flex:0 0 85%;
+    }
+
+    .destination-image{
+        height:180px;
+    }
+
+    .popular-destination{
+        padding:20px 16px;
+    }
+
+    .popular-title{
+        font-size:26px;
+    }
+
+    .popular-destniation-card{
+        grid-template-columns:1fr 1fr;
+        gap:16px;
+    }
+
+}
+
+
+/* ===========================
+   Mobile (576px)
+=========================== */
+
+@media screen and (max-width:576px){
+
+    .header-dashboard{
+        padding:18px 14px;
+    }
+
+    .header-title{
+        font-size:24px;
+    }
+
+    .header-description{
+        font-size:14px;
+    }
+
+    .search-card{
+        height:45px;
+        padding:0 14px;
+    }
+
+    .input{
+        font-size:14px;
+    }
+
+    .your-trip-container{
+        padding:18px 14px;
+    }
+
+    .your-trip-title{
+        font-size:22px;
+        margin-bottom:18px;
+    }
+
+    .trip-item{
+        flex:0 0 100%;
+    }
+
+    .destination-image{
+        height:170px;
+    }
+
+    .destination{
+        font-size:20px;
+    }
+
+    .country{
+        font-size:14px;
+    }
+
+    .day,
+    .date,
+    .budget,
+    .amount{
+        font-size:14px;
+    }
+
+    .pagination-card{
+        gap:12px;
+        flex-wrap:wrap;
+    }
+
+    .page-btn{
+        padding:8px 14px;
+        font-size:14px;
+    }
+
+    .popular-destination{
+        padding:18px 14px;
+    }
+
+    .popular-title{
+        font-size:22px;
+    }
+
+    .popular-destniation-card{
+        grid-template-columns:1fr;
+    }
+
+    .popular-destination-item{
+        height:220px;
+    }
+
+}
+
+
+/* ===========================
+   Small Mobile (400px)
+=========================== */
+
+@media screen and (max-width:400px){
+
+    .header-title{
+        font-size:21px;
+    }
+
+    .your-trip-title,
+    .popular-title{
+        font-size:20px;
+    }
+
+    .destination{
+        font-size:18px;
+    }
+
+    .popular-destination-item{
+        height:180px;
+    }
+
+}

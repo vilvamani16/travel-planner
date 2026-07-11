@@ -1,10 +1,1044 @@
+
+/* ===============================
+   GENERATE TRIP PAGE
+=================================*/
+
 .generate-trip-container{
+    width:100%;
+    min-height:100vh;
+    padding:35px;
     background-image: url("/bg-img.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    min-height: 100vh;
-    flex: 1;
-    border-left: 1px solid #ffffff2f;
-    padding:40px;
+}
+
+/* ===============================
+   HEADER
+=================================*/
+
+.generate-tip-header{
+    margin-bottom:30px;
+}
+
+.new-trip-title{
+    font-size:40px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+.new-trip-description{
+    margin-top:8px;
+    color:#64748b;
+    font-size:17px;
+}
+
+/* ===============================
+   MAIN CARD
+=================================*/
+
+.generate-trip-card{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+}
+
+/* ===============================
+   LEFT SIDE
+=================================*/
+
+.generate-trip-group{
+    flex:1.1;
+}
+
+.generate-trip-form{
+    background:#fff;
+    border-radius:25px;
+    padding:35px;
+
+    box-shadow:
+    0 8px 30px rgba(0,0,0,.08);
+
+    animation:fadeLeft .8s ease;
+}
+
+/* ===============================
+   TITLE
+=================================*/
+
+.generate-text-card{
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    margin-bottom:30px;
+
+}
+
+.generate-logo{
+
+    width:60px;
+    height:60px;
+
+    border-radius:18px;
+
+    background:#4f46e5;
+
+}
+
+.generate-form-title{
+
+    font-size:28px;
+
+    color:#0f172a;
+
+    margin-bottom:5px;
+
+}
+
+.generate-form-description{
+
+    color:#64748b;
+
+    line-height:1.5;
+
+}
+
+/* ===============================
+   INPUT
+=================================*/
+
+.generate-trip-input-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:22px;
+
+}
+
+.label{
+
+    font-size:15px;
+
+    color:#334155;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+.generate-input-box{
+
+    width:100%;
+
+    height:55px;
+
+    border-radius:15px;
+
+    border:1px solid #dbe4ee;
+
+    padding:0 18px;
+
+    font-size:16px;
+
+    background:white;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.generate-input-box:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+
+}
+
+/* Interest Grid */
+
+.interest-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-top:12px;
+}
+
+/* Interest Card */
+
+.interest-card{
+
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    gap:10px;
+
+    padding:14px 18px;
+
+    border:1px solid #dbe4ee;
+    border-radius:14px;
+
+    background:#ffffff;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+
+    font-size:15px;
+    font-weight:500;
+
+}
+
+.interest-card:hover{
+
+    border-color:#2563eb;
+
+    background:#eef5ff;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(37,99,235,.12);
+
+}
+
+/* Checkbox */
+
+.interest-card input{
+
+    width:18px;
+    height:18px;
+
+    accent-color:#2563eb;
+
+    cursor:pointer;
+
+}
+
+/* Checked */
+
+.interest-card:has(input:checked){
+
+    background:#2563eb;
+
+    color:white;
+
+    border-color:#2563eb;
+
+    box-shadow:0 10px 20px rgba(37,99,235,.35);
+
+}
+
+/* ===============================
+   TWO COLUMN
+=================================*/
+
+.days-budget-card,
+
+.country-code-card{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:18px;
+
+}
+
+/* ===============================
+   BUTTON
+=================================*/
+
+.generate-trip-btn{
+
+    margin-top:30px;
+
+}
+
+.generate-btn{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(90deg,#6d5dfc,#2563eb);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.generate-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 18px 35px rgba(37,99,235,.35);
+
+}
+
+/* ===============================
+   FOOTER
+=================================*/
+
+.geneter-footer-card{
+
+    margin-top:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.generate-footer-text{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+/* ===================================
+   RIGHT SIDE
+=================================== */
+
+.generate-trip-details{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    animation:fadeRight .8s ease;
+}
+
+/* ===================================
+   HERO CARD
+=================================== */
+
+.trip-details-card{
+    position:relative;
+    width:100%;
+    height:430px;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.45)),
+        url("/loginpage.png");
+
+    background-size:cover;
+    background-position:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+    transition:.4s;
+}
+
+.trip-details-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.trip-details-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        transparent,
+        rgba(0,0,0,.55)
+    );
+
+}
+
+/* ===================================
+   QUOTE
+=================================== */
+
+.trip-details-card::after{
+
+    content:"The world is a book and those who do not travel read only one page.";
+
+    position:absolute;
+
+    top:40px;
+
+    left:40px;
+
+    width:65%;
+
+    color:white;
+
+    font-size:28px;
+
+    line-height:1.4;
+
+    font-weight:700;
+
+    z-index:5;
+
+}
+
+/* ===================================
+   FEATURE BOX
+=================================== */
+
+.generate-trip-feature{
+
+    position:absolute;
+
+    bottom:25px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:92%;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:22px;
+
+    padding:25px;
+
+    z-index:10;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+}
+
+.feature-card{
+
+    text-align:center;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.feature-image{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:18px;
+
+    margin:auto;
+
+    margin-bottom:15px;
+
+    background:linear-gradient(
+        135deg,
+        #6d5dfc,
+        #2563eb
+    );
+
+}
+
+.feature-title{
+
+    font-size:18px;
+
+    color:#0f172a;
+
+    margin-bottom:8px;
+
+}
+
+.feature-description{
+
+    font-size:14px;
+
+    color:#64748b;
+
+    line-height:1.5;
+
+}
+
+/* ===================================
+   BENEFITS CARD
+=================================== */
+
+.benefits-card{
+
+    background-image: url("/sidebar-img.png");
+
+    border-radius:22px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.benefits-card h2{
+
+    color:#0f172a;
+
+    margin-bottom:25px;
+
+    font-size:28px;
+
+}
+
+.denefits-text-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:18px;
+
+}
+
+.denefits-text-card::before{
+
+    content:"✔";
+
+    width:28px;
+
+    height:28px;
+
+    border-radius:50%;
+
+    background:#10b981;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+}
+
+.benefit-text{
+
+    color:#334155;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+/* ===================================
+   ANIMATION
+=================================== */
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.feature-card{
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+.feature-card:nth-child(2){
+
+    animation-delay:.4s;
+
+}
+
+.feature-card:nth-child(3){
+
+    animation-delay:.8s;
+
+}
+
+.feature-card:nth-child(4){
+
+    animation-delay:1.2s;
+
+}
+
+/* ======================================
+   RESPONSIVE - LARGE LAPTOP
+====================================== */
+
+@media screen and (max-width:1400px){
+
+    .generate-trip-card{
+        gap:20px;
+    }
+
+    .generate-trip-form{
+        padding:30px;
+    }
+
+    .generate-trip-feature{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ======================================
+   TABLET
+====================================== */
+
+@media screen and (max-width:992px){
+
+    .generate-trip-container{
+
+        padding:25px;
+
+    }
+
+    .generate-trip-card{
+
+        flex-direction:column;
+
+    }
+
+    .generate-trip-group{
+
+        width:100%;
+
+    }
+
+    .generate-trip-details{
+
+        width:100%;
+
+    }
+
+    .trip-details-card{
+
+        height:380px;
+
+    }
+
+    .trip-details-card::after{
+
+        width:80%;
+
+        font-size:24px;
+
+        top:25px;
+
+        left:25px;
+
+    }
+
+    .generate-trip-feature{
+
+        position:relative;
+
+        bottom:auto;
+
+        left:auto;
+
+        transform:none;
+
+        width:100%;
+
+        margin-top:250px;
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+/* ======================================
+   MOBILE
+====================================== */
+
+@media screen and (max-width:768px){
+
+    .generate-trip-container{
+
+        padding:18px;
+
+    }
+
+    .new-trip-title{
+
+        font-size:30px;
+
+    }
+
+    .new-trip-description{
+
+        font-size:15px;
+
+    }
+
+    .generate-trip-form{
+
+        padding:20px;
+
+        border-radius:20px;
+
+    }
+
+    .generate-text-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .generate-logo{
+
+        width:55px;
+
+        height:55px;
+
+    }
+
+    .generate-form-title{
+
+        font-size:24px;
+
+    }
+
+    .generate-form-description{
+
+        font-size:14px;
+
+    }
+
+    .days-budget-card,
+
+    .country-code-card{
+
+        grid-template-columns:1fr;
+
+        gap:15px;
+
+    }
+
+    .generate-input-box{
+
+        height:50px;
+
+        font-size:15px;
+
+    }
+
+    .generate-btn{
+
+        height:52px;
+
+        font-size:16px;
+
+    }
+
+    .trip-details-card{
+
+        height:300px;
+
+    }
+
+    .trip-details-card::after{
+
+        width:85%;
+
+        font-size:20px;
+
+        left:20px;
+
+        top:20px;
+
+    }
+
+    .generate-trip-feature{
+
+        margin-top:180px;
+
+        grid-template-columns:1fr;
+
+        padding:18px;
+
+    }
+
+    .feature-image{
+
+        width:55px;
+
+        height:55px;
+
+    }
+
+    .feature-title{
+
+        font-size:16px;
+
+    }
+
+    .feature-description{
+
+        font-size:13px;
+
+    }
+
+    .benefits-card{
+
+        padding:20px;
+
+    }
+
+    .benefits-card h2{
+
+        font-size:24px;
+
+    }
+
+    .benefit-text{
+
+        font-size:15px;
+
+    }
+
+    .interest-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+/* ======================================
+   SMALL MOBILE
+====================================== */
+
+@media screen and (max-width:480px){
+
+    .generate-trip-container{
+
+        padding:15px;
+
+    }
+
+    .new-trip-title{
+
+        font-size:26px;
+
+    }
+
+    .new-trip-description{
+
+        font-size:14px;
+
+    }
+
+    .generate-trip-form{
+
+        padding:18px;
+
+    }
+
+    .generate-logo{
+
+        width:45px;
+
+        height:45px;
+
+    }
+
+    .generate-form-title{
+
+        font-size:22px;
+
+    }
+
+    .generate-form-description{
+
+        font-size:13px;
+
+    }
+
+    .label{
+
+        font-size:14px;
+
+    }
+
+    .generate-input-box{
+
+        height:48px;
+
+        font-size:14px;
+
+        padding:0 14px;
+
+    }
+
+    .generate-btn{
+
+        height:48px;
+
+        font-size:15px;
+
+    }
+
+    .trip-details-card{
+
+        height:260px;
+
+    }
+
+    .trip-details-card::after{
+
+        font-size:18px;
+
+        width:90%;
+
+    }
+
+    .generate-trip-feature{
+
+        padding:15px;
+
+        gap:15px;
+
+    }
+
+    .feature-image{
+
+        width:48px;
+
+        height:48px;
+
+    }
+
+    .feature-title{
+
+        font-size:15px;
+
+    }
+
+    .feature-description{
+
+        font-size:12px;
+
+    }
+
+    .benefits-card{
+
+        padding:18px;
+
+    }
+
+    .benefits-card h2{
+
+        font-size:20px;
+
+    }
+
+    .benefit-text{
+
+        font-size:14px;
+
+    }
+
+    .interest-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
 }

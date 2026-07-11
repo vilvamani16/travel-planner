@@ -36,6 +36,7 @@ const popularDestinations = [
 const Dashboard = () => {
     const [tripsList, setTripsList] = useState([])
     const [currentPage, setCurrentPage] = useState(1);
+    const [search, setSearch] = useState("")
 
     useEffect(() => {
         const getTripsList = async() => {
@@ -63,6 +64,10 @@ const Dashboard = () => {
         getTripsList()
     }, [])
 
+    const filteredTrip = tripsList.filter((trip) => (
+        trip.destination.toLowerCase().includes(search.toLowerCase())
+    ))
+
     const user = JSON.parse(localStorage.getItem("user"));
 
     console.log(user)
@@ -72,9 +77,9 @@ const Dashboard = () => {
     const startIndex = (currentPage - 1) * cardsPerPage;
     const endIndex = startIndex + cardsPerPage;
 
-    const currentTrips = tripsList.slice(startIndex, endIndex);
+    const currentTrips = filteredTrip.slice(startIndex, endIndex);
 
-    const totalPages = Math.ceil(tripsList.length / cardsPerPage);
+    const totalPages = Math.ceil(filteredTrip.length / cardsPerPage);
 
     const formatDate = (date) => {
         return new Date(date).toLocaleDateString("en-GB", {
@@ -93,7 +98,7 @@ const Dashboard = () => {
                 </div>
                 <div className="search-card">
                     <FaSearch/>
-                    <input type="search" placeholder="Trips, destination" className="input"/>
+                    <input type="search" placeholder="Trips, destination" className="input" value={search} onChange={(e) => setSearch(e.target.value)}/>
                 </div>
             </div>
             <div className="your-trip-container">
